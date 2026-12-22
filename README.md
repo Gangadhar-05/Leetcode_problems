@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0779-k-th-symbol-in-grammar](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/0779-k-th-symbol-in-grammar) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1486-xor-operation-in-an-array](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1486-xor-operation-in-an-array) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1441-build-an-array-with-stack-operations](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1441-build-an-array-with-stack-operations) |
 | [1472-design-browser-history](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1472-design-browser-history) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2090-k-radius-subarray-averages](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/2090-k-radius-subarray-averages) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0622-design-circular-queue](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/0933-number-of-recent-calls) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Data Stream
 |  |
 | ------- |
@@ -126,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/0682-baseball-game) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1441-build-an-array-with-stack-operations) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2295-replace-elements-in-an-array](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/2295-replace-elements-in-an-array) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## String
@@ -170,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/0779-k-th-symbol-in-grammar) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Doubly-Linked List
 |  |
 | ------- |
