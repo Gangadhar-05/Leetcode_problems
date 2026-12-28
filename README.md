@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Stack
 |  |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1248-count-number-of-nice-subarrays](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [2485-find-the-pivot-integer](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/2485-find-the-pivot-integer) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Gangadhar-05/Leetcode_problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
